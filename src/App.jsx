@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
+import profilePortrait from './assets/aryandi-profile.png'
 import './App.css'
 
 const strengths = [
@@ -65,7 +66,7 @@ function App() {
               <div className="home-socials"><a href="https://github.com/Andhyonoki" target="_blank" rel="noreferrer">GITHUB <Arrow /></a><a href="https://www.linkedin.com/in/aryandi-andi-151b27268" target="_blank" rel="noreferrer">LINKEDIN <Arrow /></a><span>PAREPARE · INDONESIA</span></div>
             </div>
             <div className="home-portrait-stage">
-              <img className="home-portrait-cutout" src={`${import.meta.env.BASE_URL}aryandi-profile.png`} alt="Potret Aryandi mengenakan jas almamater oranye" />
+              <img className="home-portrait-cutout" src={profilePortrait} alt="Potret Aryandi mengenakan jas almamater oranye" />
             </div>
           </div>
           <a className="home-scroll" href="#tentang"><span>SCROLL UNTUK MELIHAT PORTOFOLIO</span><i /></a>
