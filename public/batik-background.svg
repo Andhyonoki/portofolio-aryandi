@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 1400" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <filter id="line-contrast">
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="6" intercept="0" />
+      </feComponentTransfer>
+    </filter>
+    <mask id="batik-lines" mask-type="alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="990" height="1400">
+      <image href="/batik-pattern.png" width="990" height="1400" filter="url(#line-contrast)" />
+    </mask>
+    <linearGradient id="light-sweep" x1="-300" y1="0" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f4d28f" stop-opacity="0" />
+      <stop offset=".44" stop-color="#f4d28f" stop-opacity=".12" />
+      <stop offset=".5" stop-color="#fff3ce" stop-opacity=".95" />
+      <stop offset=".56" stop-color="#f4d28f" stop-opacity=".12" />
+      <stop offset="1" stop-color="#f4d28f" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-700 0" to="1680 0" dur="5s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+  <image href="/batik-pattern.png" width="990" height="1400" preserveAspectRatio="xMidYMid meet" />
+  <rect width="990" height="1400" fill="#e6b96f" opacity=".92" mask="url(#batik-lines)" />
+  <rect width="990" height="1400" fill="url(#light-sweep)" mask="url(#batik-lines)" />
+</svg>
